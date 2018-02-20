@@ -9,5 +9,5 @@ A look on:
 - first::rest,rec
 - Combining expressions
 
-
+### Session X: A simple exercise
 
