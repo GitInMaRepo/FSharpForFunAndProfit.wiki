@@ -1,13 +1,11 @@
 # Sessions
 Notes for the session ideas I take from this site.
 
-### Session 1: Expressions not Statements
-An overview over some of the most fundamental features of any functional language: Expressions.
-A look on:
-- writing Expressions
-- Pattern matching
-- first::rest,rec
-- Combining expressions
+### Session 1: Language basics
+A short introduction to the core language concepts of FSharp
 
-### Session X: A simple exercise
+### Session 2: Expressions not Statements
+A simple exercise in c# and f#. We write a quicksort-like sorting function
+
+
 
